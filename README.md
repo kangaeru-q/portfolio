@@ -2,36 +2,37 @@
 
 Пакет для выхода на первых **международных** крипто-заказчиков: 3 демо-кейса + портфолио-сайт (EN) + аутрич-кит (EN-шаблоны). Оплата — USDT.
 
+**Сайт в интернете:** https://kangaeru-q.github.io/portfolio/
+**Репозиторий:** https://github.com/kangaeru-q/portfolio
+
 ## Структура
 ```
 crypto-portfolio/
-├── portfolio/            # портфолио-сайт (one-page, тёмный web3-стиль)
-│   ├── index.html
-│   ├── css/style.css
-│   └── js/main.js
-├── demos/                # живые демо для кейсов
-│   ├── presale-landing/  # кейс 1: лендинг мемкоин-пресейла (HTML)
-│   ├── tg-bot/           # кейс 2: реферал/раздача-бот (Python + Telegram API)
-│   └── parser/           # кейс 3: монитор DEXScreener → Telegram/CSV (Python)
-└── outreach/
+├── index.html             # портфолио-сайт (one-page, тёмный web3-стиль)
+├── css/style.css
+├── js/main.js
+├── demos/                 # живые демо для кейсов
+│   ├── presale-landing/   # кейс 1: лендинг мемкоин-пресейла (HTML)
+│   ├── tg-bot/            # кейс 2: реферал/раздача-бот (Python + Telegram API)
+│   └── parser/            # кейс 3: монитор DEXScreener → Telegram/CSV (Python)
+└── outreach/              # НЕ в git: стратегия и шаблоны (приватно, локально)
     ├── outreach-kit.md    # план (международный): каналы, цели, тактика, прайс, глоссарий
-    └── dm-templates-en.md # EN-шаблоны DM (основные, для международки)
+    ├── dm-templates-en.md # EN-шаблоны DM (основные, ссылки уже вписаны)
+    └── targets-list.md    # список целей для первых DM (свежие проекты)
 ```
 
-## Как запустить локально
-Просто открой `portfolio/index.html` в браузере (демо-лендинг тоже статический).
-Кейсы 2 и 3: см. `README` в их папках (файлы `bot.py` / `monitor.py` + `requirements.txt`).
+## Обновление сайта
+1. Правь файлы в `C:\Users\Noname\crypto-portfolio`.
+2. `git add . && git commit -m "описание" && git push` — сайт обновится автоматически за ~1 минуту.
 
-## Деплой портфолио (бесплатно, 5 минут)
-1. Заведи аккаунт на **github.com**.
-2. `git init && git add . && git commit -m "portfolio"` в папке `crypto-portfolio`.
-3. Создай репозиторий на GitHub и запушь.
-4. Открой **vercel.com** → Import repo → Deploy (нужен аккаунт, бесплатно).
-5. Получишь ссылку вида `portfolio.vercel.app` — её и вставляй в DM-шаблоны.
+## Кейсы 2 и 3 (запуск локально)
+- `demos/tg-bot/`: `pip install -r requirements.txt`, токен от @BotFather → `python bot.py`.
+- `demos/parser/`: `pip install -r requirements.txt`, токен + chat_id → `python monitor.py`.
 
-## Перед запуском аутрича (чек-лист)
-- [x] `portfolio/index.html` — Telegram подключён (https://t.me/nederet).
-- [ ] Вставить свои ссылки GitHub/Vercel в `outreach/dm-templates-en.md`.
+## Чек-лист аутрича (осталось)
+- [x] Сайт задеплоен: https://kangaeru-q.github.io/portfolio/
+- [x] Telegram подключён (https://t.me/nederet)
+- [x] Ссылки вписаны в `dm-templates-en.md`
 - [ ] Зарегистрироваться на **Dework + Gitcoin** (баунти, оплата в крипте).
 - [ ] Создать таблицу трекинга (см. outreach-kit.md §5).
 - [ ] Найти первые 20 целей на X/DEXScreener и отправить первые 10 EN-DM.
